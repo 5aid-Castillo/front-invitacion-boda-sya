@@ -1,0 +1,56 @@
+components/
+│
+├── hero/
+│   └── HeroSection.vue
+│
+├── invitation/
+│   └── InvitationSection.vue
+│
+├── save-the-date/
+│   └── SaveTheDateSection.vue
+│
+├── details/
+│   ├── WeddingDetailsSection.vue
+│   ├── EventCard.vue
+│   ├── Countdown.vue
+│   └── LocationButton.vue
+│
+├── accommodation/
+│   ├── AccommodationSection.vue
+│   └── HotelCard.vue
+│
+├── gifts/
+│   ├── GiftRegistrySection.vue
+│   └── GiftOptionCard.vue
+│
+├── rsvp/
+│   ├── RsvpSection.vue
+│   ├── RsvpForm.vue
+│   └── RsvpSuccess.vue
+│
+└── gallery/
+    ├── GallerySection.vue
+    ├── GalleryGrid.vue
+    └── Lightbox.vue
+
+
+
+<template>
+  <main class="wedding-invitation">
+    <HeroSection />
+
+    <InvitationSection />
+
+    <SaveTheDateSection />
+
+    <WeddingDetailsSection />
+
+    <AccommodationSection />
+
+    <GiftRegistrySection />
+
+    <RsvpSection />
+
+    <GallerySection />
+  </main>
+</template>
