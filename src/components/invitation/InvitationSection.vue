@@ -14,7 +14,7 @@ withDefaults(defineProps<Props>(), {
     'Hay momentos que se quedan para siempre en el corazón. Después de tantos momentos compartidos, queremos celebrar este nuevo capítulo contigo.',
   secondaryMessage:
     'Nos encantaría contar con tu presencia en este día tan especial.',
-  signature: 'Sebastián y America',
+  signature: 'Sebastián y América',
   sectionId: 'invitation',
 })
 

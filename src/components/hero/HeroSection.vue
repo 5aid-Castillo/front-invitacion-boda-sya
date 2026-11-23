@@ -10,7 +10,7 @@ interface Props {
 }
 
 const props = withDefaults(defineProps<Props>(), {
-  coupleNames: 'Sebastián  &  America',
+  coupleNames: 'Sebastián  &  América',
   weddingDate: '10 de abril de 2027',
   subtitle: 'Nos vamos a casar',
   imageUrl: '',
@@ -148,9 +148,9 @@ onBeforeUnmount(() => {
   class="hero-names"
   v-reveal="{ direction: 'up', delay: 1000 }"
 >
-  <span>Sebastian</span>
+  <span>Sebastián</span>
   <span class="hero-names__ampersand">&</span>
-  <span>America</span>
+  <span>América</span>
 </h1>
 
       <p

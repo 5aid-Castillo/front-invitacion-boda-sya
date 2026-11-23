@@ -62,7 +62,7 @@ const handleSubmit = async () => {
         </p>
 
         <h1 class="login-header__title">
-          Sua & America
+          Sebastián & América
         </h1>
 
         <p class="login-header__description">
