@@ -230,9 +230,12 @@ withDefaults(defineProps<Props>(), {
 }
 
 .accommodation__grid {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 1.25rem;
+    display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
+  gap: 1.5rem;
+  width: 100%;
+  max-width: 850px;
+  margin: 0 auto;
 }
 
 .accommodation-card {
@@ -343,7 +346,6 @@ withDefaults(defineProps<Props>(), {
   .accommodation__grid {
     grid-template-columns: 1fr;
     max-width: 500px;
-    margin: 0 auto;
   }
 }
 

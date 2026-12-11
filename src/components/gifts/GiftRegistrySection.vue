@@ -219,10 +219,11 @@ withDefaults(defineProps<Props>(), {
 }
 
 .gift-registry__grid {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
+    display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
   gap: 1.5rem;
-  max-width: 720px;
+  width: 100%;
+  max-width: 850px;
   margin: 0 auto;
 }
 
